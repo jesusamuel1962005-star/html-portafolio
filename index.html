@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width,initial-scale=1" />
+            <title>Portafolio</title>
+            <style>
+                :root{--accent:#0b74de;--muted:#666;--card:#fff;--bg:#f6f8fb}
+                *{box-sizing:border-box}
+                body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.4;margin:0;background:var(--bg);color:#222}
+                .site-header{background:linear-gradient(90deg,var(--accent),#4aa3ff);color:#fff;padding:28px 16px}
+                .container{max-width:960px;margin:0 auto;padding:24px}
+                .brand{margin:0;font-size:1.6rem}
+                nav{margin-top:8px}
+                nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-right:12px;font-weight:600}
+                main{padding:28px 0}
+                .intro{margin-bottom:18px}
+                .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+                .card{background:var(--card);border-radius:8px;padding:12px;box-shadow:0 6px 18px rgba(20,30,60,0.08);overflow:hidden}
+                .card img{display:block;width:100%;height:200px;object-fit:cover;border-radius:6px}
+                .card h3{margin:10px 0 6px;font-size:1.05rem}
+                .card p{margin:0;color:var(--muted);font-size:0.95rem}
+                .card a{color:var(--accent);text-decoration:none;font-weight:600}
+                footer{padding:18px 0;color:var(--muted);font-size:0.9rem}
+                @media (max-width:420px){.brand{font-size:1.25rem}}
+            </style>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container">
+                <h1 class="brand">Mi portafolio</h1>
+                <nav>
+                    <a href="./public/about.html">Sobre mí</a>
+                    <a href="./public/contact.html">Contacto</a>
+                    <a href="./public/movie-ranking.html">Proyecto: Ranking de películas</a>
+                    <a href="./public/birthday-invite.html">Proyecto: Invitación de cumpleaños</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="container">
+            <section class="intro">
+                <p>Bienvenido a mi portafolio. Aquí encontrarás algunos de mis proyectos realizados durante el curso. Haz clic en cualquiera de las tarjetas para ver la página del proyecto.</p>
+            </section>
+
+            <section class="projects" aria-label="Proyectos">
+                <article class="card">
+                    <a href="./public/movie-ranking.html"><img src="./assets/images/Peliculas.png" alt="Vista previa: Ranking de películas" /></a>
+                    <h3><a href="./public/movie-ranking.html">Ranking de películas</a></h3>
+                    <p>Lista de películas favoritas con imágenes y puntuaciones. Haz clic para abrir el proyecto.</p>
+                </article>
+
+                <article class="card">
+                    <a href="./public/birthday-invite.html"><img src="./assets/images/Cumpleaños.png" alt="Vista previa: Invitación de cumpleaños" /></a>
+                    <h3><a href="./public/birthday-invite.html">Invitación de cumpleaños</a></h3>
+                    <p>Pequeña landing para una invitación con diseño responsivo.</p>
+                </article>
+
+                <article class="card">
+                    <a href="./public/about.html"><img src="./assets/images/about-preview.png" alt="Vista previa: Sobre mí" /></a>
+                    <h3><a href="./public/about.html">Página Sobre mí</a></h3>
+                    <p>Información breve sobre mi experiencia y contacto.</p>
+                </article>
+
+                <article class="card">
+                    <a href="./public/contact.html"><img src="./assets/images/contact-preview.png" alt="Vista previa: Contacto" /></a>
+                    <h3><a href="./public/contact.html">Página de Contacto</a></h3>
+                    <p>Formulario de contacto simple (puedes añadir acción o usar un servicio de formularios).</p>
+                </article>
+            </section>
+        </main>
+
+        <footer class="container">
+            <p>© <strong>Tu nombre</strong>. <a href="./public/contact.html">Contáctame</a> • <a href="./public/about.html">Sobre mí</a></p>
+        </footer>
+
+    </body>
+
+</html>
+
+<!-- TODO 1: Crear la plantilla HTML básica (boilerplate) -->
+
+<!-- TODO 2: Añadir el HTML de tus proyectos anteriores en la carpeta `public` -->
+
+<!-- TODO 3: Hacer capturas de pantalla de las vistas previas de tus proyectos y añadir las imágenes a la carpeta `images` -->
+
+<!-- TODO 4: Añadir títulos/subtítulos, etc. -->
+
+<!-- TODO 5: Añadir enlaces a las páginas de los proyectos -->
+
+<!-- TODO 6: Añadir imágenes para mostrar las vistas previas de los proyectos
+SUGERENCIA para TODO 6: Puedes usar el atributo height con valor 200 para reducir el tamaño de la imagen:
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img#attr-height -->
+
+<!-- TODO 7: Añadir los enlaces a las páginas "Contacto" y "Sobre mí" -->
